@@ -1,4 +1,4 @@
-# Criando Tags
+## Criando Tags
 
 O Git usa dois tipos de tags: **Leve** e **Anotada**.
 Uma tag do tipo leve é muito parecida com um branch que não muda – Ela apenas aponta para um commit em especifico.
@@ -28,7 +28,7 @@ v1.4-lw
 v1.5
 ```
 
-### Consultando Tag
+## Consultando Tags
 
 Você pode ver os dados da tag juntamente com o commit onde ela foi realizada usando o comando git show:
 
