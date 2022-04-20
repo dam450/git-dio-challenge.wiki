@@ -13,15 +13,6 @@ v0.1
 v1.3
 v1.4
 ```
-Você pode ver os dados da tag juntamente com o commit onde ela foi realizada usando o comando git show:
-
-```
-$ git show v1.4
-tag v1.4
-Tagger: Ben Straub <ben@straub.cc>
-Date:   Sat May 3 20:19:12 2014 -0700
-```
-
 
 ### Tags de Tipo Leve
 
@@ -35,4 +26,15 @@ v1.3
 v1.4
 v1.4-lw
 v1.5
+```
+
+### Consultando Tag
+
+Você pode ver os dados da tag juntamente com o commit onde ela foi realizada usando o comando git show:
+
+```
+$ git show v1.4
+tag v1.4
+Tagger: Ben Straub <ben@straub.cc>
+Date:   Sat May 3 20:19:12 2014 -0700
 ```
